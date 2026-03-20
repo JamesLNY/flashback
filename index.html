@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <nav class="navbar navbar-dark bg-dark">
+      <p class="navbar-brand mb-0">A Tale for the Time Being Flashback</p>
+      <p class="navbar-brand mb-0 mr-0" id="points">
+        Points: 0
+      </p>
+    </nav>
+    <br/>
+    <div class="container">
+      <div class="progress">
+        <div class="progress-bar bg-success" id="progress-bar" style="width: 0%"></div>
+      </div>
+    </div>
+    <div class="container d-flex" style="height: 85vh;">
+      <div class="container align-self-center overflow-scroll">
+        <div id="timeline" class="list-group">
+          <div id="event-0"></div>
+          <div id="event-100"></div>
+        </div>
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/sortablejs@latest/Sortable.min.js"></script>
+    <script src="./script.js" type="module"></script>
+  </body>
+</html>
